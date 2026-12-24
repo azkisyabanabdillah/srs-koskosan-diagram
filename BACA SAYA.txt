@@ -1,0 +1,28 @@
+KitaKos - website demo pemesanan kos di sekitar kampus
+=====================================================
+
+ISI FOLDER
+  index.html   halaman utama
+  style.css    tampilan (warna, tata letak)
+  app.js       logika (data, menu, tombol)
+  images/      foto kamar (ruangan, dapur, kamar mandi)
+
+CARA MEMBUKA DI VS CODE
+  1. Ekstrak file ZIP ini.
+  2. Di VS Code pilih File > Open Folder, lalu pilih folder kitakos.
+  3. Pasang ekstensi "Live Server" (Ritwick Dey) dari menu Extensions.
+  4. Klik kanan index.html, pilih "Open with Live Server".
+     Setiap kali file disimpan, halaman di browser ikut diperbarui.
+  (Tanpa Live Server, index.html juga bisa dibuka langsung dengan klik dua kali.)
+
+CARA KERJA
+  - Klik Masuk di halaman login (kolom tidak perlu diisi) untuk membuka tampilan Penghuni.
+  - Pindah ke tampilan Admin lewat menu di pojok kanan atas (avatar), dan sebaliknya.
+  - Data contoh tersimpan di browser (localStorage). Pilih "Reset data demo" di menu
+    pojok kanan atas untuk mengembalikan data ke awal.
+
+BAGIAN YANG MUDAH DIUBAH (di app.js)
+  - Data awal kamar, penghuni, tagihan, laporan : fungsi seed()
+  - Nomor pembayaran WhatsApp                   : konstanta WA_NUMBER di baris atas
+  - Kamar yang dipakai di tampilan penghuni     : konstanta ME_ROOM
+  - Warna dan font                              : variabel di bagian atas style.css
